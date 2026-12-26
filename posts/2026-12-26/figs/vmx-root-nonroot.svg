@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 430" role="img" aria-labelledby="t d" font-family="-apple-system, 'Hiragino Sans', 'Noto Sans JP', 'Yu Gothic', sans-serif" text-anchor="middle" fill="#1f2937">
+<title id="t">VMX root / non-rootとリングの関係</title>
+<desc id="d">rootとnon-rootのそれぞれにring 0からring 3の同心円がある。VM entryはrootのring 0からゲストへ、VM exitはゲストのどのリングからでもrootのring 0へ移る。</desc>
+<defs>
+<marker id="b" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#1d4ed8"/></marker>
+<marker id="c" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#c2410c"/></marker>
+</defs>
+<rect width="860" height="430" rx="8" fill="#fff"/>
+<rect x="10" y="10" width="360" height="410" rx="10" fill="#f8fafc" stroke="#1d4ed8" stroke-width="1.5"/>
+<rect x="490" y="10" width="360" height="410" rx="10" fill="#fffaf5" stroke="#c2410c" stroke-width="1.5"/>
+<text x="190" y="42" font-size="18" font-weight="bold">VMX root（ホスト）</text>
+<text x="670" y="42" font-size="18" font-weight="bold">VMX non-root（ゲスト）</text>
+<circle cx="190" cy="235" r="165" fill="#dbeafe" stroke="#4b5563"/>
+<circle cx="190" cy="235" r="128" fill="#bfdbfe" stroke="#4b5563"/>
+<circle cx="190" cy="235" r="93" fill="#93c5fd" stroke="#4b5563"/>
+<circle cx="190" cy="235" r="58" fill="#fff" stroke="#4b5563"/>
+<text x="190" y="93" font-size="14">ring 3</text>
+<text x="190" y="129" font-size="14">ring 2</text>
+<text x="190" y="164" font-size="14">ring 1</text>
+<text x="190" y="230" font-size="16" font-weight="bold">ring 0</text><text x="190" y="252" font-size="14">ホストカーネル</text>
+<text x="190" y="386" font-size="14">ホストのアプリ</text>
+<circle cx="670" cy="235" r="165" fill="#ffedd5" stroke="#4b5563"/>
+<circle cx="670" cy="235" r="128" fill="#fed7aa" stroke="#4b5563"/>
+<circle cx="670" cy="235" r="93" fill="#fdba74" stroke="#4b5563"/>
+<circle cx="670" cy="235" r="58" fill="#fff" stroke="#4b5563"/>
+<text x="670" y="93" font-size="14">ring 3</text>
+<text x="670" y="129" font-size="14">ring 2</text>
+<text x="670" y="164" font-size="14">ring 1</text>
+<text x="670" y="230" font-size="16" font-weight="bold">ring 0</text><text x="670" y="252" font-size="14">ゲストカーネル</text>
+<text x="670" y="386" font-size="14">ゲストのアプリ</text>
+<path d="M246 220H487" stroke="#1d4ed8" stroke-width="2.5" marker-end="url(#b)"/>
+<path d="M490 252H248" stroke="#c2410c" stroke-width="2.5" marker-end="url(#c)"/>
+<text x="430" y="210" font-size="16" font-weight="bold" fill="#1d4ed8">VM entry</text>
+<text x="430" y="275" font-size="16" font-weight="bold" fill="#c2410c">VM exit</text>
+</svg>

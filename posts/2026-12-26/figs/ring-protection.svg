@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 370" role="img" aria-labelledby="t d" font-family="-apple-system, 'Hiragino Sans', 'Noto Sans JP', 'Yu Gothic', sans-serif" text-anchor="middle" fill="#1f2937">
+<title id="t">リングプロテクション</title>
+<desc id="d">同心円の中心がring 0のカーネル、一番外側がring 3のユーザランド。内側ほど権限が強い。</desc>
+<defs>
+<marker id="b" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#1d4ed8"/></marker>
+<marker id="c" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#c2410c"/></marker>
+</defs>
+<rect width="760" height="370" rx="8" fill="#fff"/>
+<circle cx="380" cy="185" r="165" fill="#dbeafe" stroke="#4b5563"/>
+<circle cx="380" cy="185" r="128" fill="#bfdbfe" stroke="#4b5563"/>
+<circle cx="380" cy="185" r="93" fill="#93c5fd" stroke="#4b5563"/>
+<circle cx="380" cy="185" r="58" fill="#fff" stroke="#4b5563"/>
+<text x="380" y="43" font-size="14">ring 3</text>
+<text x="380" y="79" font-size="14">ring 2</text>
+<text x="380" y="114" font-size="14">ring 1</text>
+<text x="380" y="180" font-size="16" font-weight="bold">ring 0</text><text x="380" y="202" font-size="14">カーネル</text>
+<text x="380" y="336" font-size="14">ユーザランド</text>
+</svg>
