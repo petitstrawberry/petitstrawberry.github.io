@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 400" role="img" aria-labelledby="t d" font-family="-apple-system, 'Hiragino Sans', 'Noto Sans JP', 'Yu Gothic', sans-serif" text-anchor="middle" fill="#1f2937">
   <title id="t">VM entry / VM exitでのVMCSの使われ方</title>
-  <desc id="d">VM entryではVMCSのゲストの状態をCPUにロードする。VM exitではCPUの状態をゲストの状態に保存し、exitの理由を書き、ホストの状態をロードする。</desc>
+  <desc id="d">VM entryではVMCSのゲストの状態をCPUにロードする。VM exitではCPUの状態をゲストの状態に保存し、VM exitの要因を書き、ホストの状態をロードする。</desc>
   <defs>
     <marker id="b" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#1d4ed8"/></marker>
     <marker id="c" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#c2410c"/></marker>
@@ -16,7 +16,7 @@
     <rect x="285" y="70" width="190" height="60" rx="6"/><rect x="285" y="145" width="190" height="60" rx="6"/><rect x="285" y="220" width="190" height="60" rx="6"/><rect x="285" y="295" width="190" height="60" rx="6"/>
   </g>
   <g font-size="16">
-    <text x="380" y="106">何をexitさせるか</text><text x="380" y="181">ゲストの状態</text><text x="380" y="256">exitの理由</text><text x="380" y="331">ホストの状態</text>
+    <text x="380" y="106">VM exitの設定</text><text x="380" y="181">ゲストの状態</text><text x="380" y="256">VM exitの要因</text><text x="380" y="331">ホストの状態</text>
   </g>
   <path d="M475 162H587" stroke="#1d4ed8" stroke-width="2.5" marker-end="url(#b)"/>
   <g stroke="#c2410c" stroke-width="2.5" marker-end="url(#c)"><path d="M590 190H478"/><path d="M590 250H478"/><path d="M285 325H173"/></g>
