@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>Scarlet on Ichigo Notes</title><link>https://ichigo.dev/tags/scarlet/</link><description>Recent content in Scarlet on Ichigo Notes</description><generator>Hugo</generator><language>ja</language><lastBuildDate>Wed, 30 Dec 2026 00:00:00 +0900</lastBuildDate><atom:link href="https://ichigo.dev/tags/scarlet/index.xml" rel="self" type="application/rss+xml"/><item><title>自作ハイパーバイザをVMXに対応させる #4（実装編:VMCSの設定）</title><link>https://ichigo.dev/posts/2026-12-30/</link><pubDate>Wed, 30 Dec 2026 00:00:00 +0900</pubDate><guid>https://ichigo.dev/posts/2026-12-30/</guid><description>&lt;p&gt;&lt;a href="https://ichigo.dev/posts/2026-12-29/"&gt;前回&lt;/a&gt;の続き。&lt;/p&gt;
 &lt;p&gt;ゲストとホストは、同じCPUのレジスタを交代で使う。VMCSは、入れ替えるレジスタの値を置いておく場所になる。&lt;sup id="fnref:1"&gt;&lt;a href="#fn:1" class="footnote-ref" role="doc-noteref"&gt;1&lt;/a&gt;&lt;/sup&gt;&lt;/p&gt;
-&lt;p&gt;&lt;img src="figs/vmcs-state-switch.svg" alt="VM entryとVM exitでの状態の入れ替え" loading="lazy"&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://ichigo.dev/posts/2026-12-30/figs/vmcs-state-switch.svg" alt="VM entryとVM exitでの状態の入れ替え" loading="lazy"&gt;&lt;/p&gt;
 &lt;p&gt;VM entry:&lt;/p&gt;
 &lt;ol&gt;
 &lt;li&gt;ゲストの値を、guest-stateに書く&lt;/li&gt;
