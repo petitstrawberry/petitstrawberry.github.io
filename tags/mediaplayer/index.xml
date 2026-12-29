@@ -1,2 +1,35 @@
 <?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>MediaPlayer on Ichigo Notes</title><link>https://ichigo.dev/tags/mediaplayer/</link><description>Recent content in MediaPlayer on Ichigo Notes</description><generator>Hugo</generator><language>ja</language><lastBuildDate>Thu, 16 Jun 2022 11:00:56 +0900</lastBuildDate><atom:link href="https://ichigo.dev/tags/mediaplayer/index.xml" rel="self" type="application/rss+xml"/><item><title>Raspberry PiとMediaPlayerを使ってOpenHomeレンダラを作る (前編)</title><link>https://ichigo.dev/posts/2022-06-16/</link><pubDate>Thu, 16 Jun 2022 11:00:56 +0900</pubDate><guid>https://ichigo.dev/posts/2022-06-16/</guid><description>&lt;p&gt;&lt;em&gt;&lt;strong&gt;音楽再生環境を何とかしたい！&lt;/strong&gt;&lt;/em&gt;&lt;/p&gt;
-&lt;p&gt;ここ数日、家での音楽再生環境の再構築をやってました。結果として良い環境が仕上がったと思います。せっかくなのでその経緯をここに記します。&lt;/p&gt;</description></item></channel></rss>
+&lt;p&gt;ここ数日、家での音楽再生環境の再構築をやってました。結果として良い環境が仕上がったと思います。せっかくなのでその経緯をここに記します。&lt;/p&gt;
+&lt;h2 id="今までの構成"&gt;今までの構成&lt;a class="anchor" href="#%e4%bb%8a%e3%81%be%e3%81%a7%e3%81%ae%e6%a7%8b%e6%88%90"&gt;#&lt;/a&gt;&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;iMac
+&lt;ul&gt;
+&lt;li&gt;MinimServer (音楽配信DLNAサーバ)&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/li&gt;
+&lt;li&gt;Raspberry Pi 4 model B
+&lt;ul&gt;
+&lt;li&gt;HiFiBerry DAC2 PRO (D/A)
+&lt;ul&gt;
+&lt;li&gt;ここからライン出力してアンプに渡す&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/li&gt;
+&lt;li&gt;moOde audio
+&lt;ul&gt;
+&lt;li&gt;mpdをWeb UIから良い感じに使えるディストリビューション&lt;/li&gt;
+&lt;li&gt;upmpdcli
+&lt;ul&gt;
+&lt;li&gt;mpdをDLNA/OpenHomeレンダラとしても使えるようにする(moOdeからはオプションとして有効にできる)&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/li&gt;
+&lt;li&gt;MacBook/iOSデバイス/Androidデバイス
+&lt;ul&gt;
+&lt;li&gt;Lumin AppやBubbleUPnPなどをOpenHomeコントローラとして使う&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;というような構成でした。基本的にはMPDクライアントを用いる使い方はせず、WebUIも使わず、単にOpenHomeレンダラとして使っていました。&lt;/p&gt;</description></item></channel></rss>
