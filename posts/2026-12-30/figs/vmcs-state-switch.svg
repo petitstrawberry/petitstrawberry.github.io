@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 540" role="img" aria-labelledby="t d" font-family="-apple-system, 'Hiragino Sans', 'Noto Sans JP', 'Yu Gothic', sans-serif" text-anchor="middle" fill="#1f2937">
+<title id="t">VM entryとVM exitでの状態の入れ替え</title>
+<desc id="d">VM entryの前に、ハイパーバイザがゲストの値をguest-stateに、ホストの値をhost-stateに書く。VM entryでCPUがguest-stateを読み込む。VM exitでは、CPUがゲストの値をguest-stateに保存し、host-stateを読み込む。その後、ハイパーバイザがguest-stateからゲストの値を読み出す。</desc>
+<defs><marker id="b" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10z" fill="#1d4ed8"/></marker><marker id="c" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10z" fill="#c2410c"/></marker></defs>
+<rect width="860" height="540" rx="8" fill="#fff"/>
+<g font-size="14" text-anchor="start"><path d="M165 24H205" stroke="#1d4ed8" stroke-width="2.5" marker-end="url(#b)"/><text x="213" y="29">ハイパーバイザが実行（VMREAD / VMWRITE）</text><path d="M555 24H595" stroke="#c2410c" stroke-width="2.5" marker-end="url(#c)"/><text x="603" y="29">CPUが自動で実行</text></g>
+<text x="20" y="73" font-size="19" font-weight="bold" text-anchor="start">VM entry</text>
+<rect x="20" y="85" width="180" height="185" rx="10" fill="#eff6ff" stroke="#1d4ed8" stroke-width="1.5"/><text x="110" y="109" font-size="16" font-weight="bold">ハイパーバイザ</text>
+<rect x="335" y="85" width="190" height="185" rx="10" fill="#f3f4f6" stroke="#6b7280" stroke-width="1.5"/><text x="430" y="109" font-size="16" font-weight="bold">VMCS</text>
+<rect x="660" y="85" width="180" height="185" rx="10" fill="#fff7ed" stroke="#c2410c" stroke-width="1.5"/><text x="750" y="109" font-size="16" font-weight="bold">CPU</text>
+<g><rect x="350" y="121" width="160" height="38" rx="6" fill="#fff" stroke="#6b7280"/><text x="430" y="145" font-size="15">control fields</text></g>
+<g><rect x="350" y="171" width="160" height="38" rx="6" fill="#fff" stroke="#6b7280"/><text x="430" y="195" font-size="15">guest-state</text></g>
+<g><rect x="350" y="221" width="160" height="38" rx="6" fill="#fff" stroke="#6b7280"/><text x="430" y="245" font-size="15">host-state</text></g>
+<g><rect x="35" y="171" width="150" height="38" rx="6" fill="#fff" stroke="#6b7280"/><text x="110" y="195" font-size="15">ゲストの値</text></g>
+<g><rect x="675" y="171" width="150" height="38" rx="6" fill="#fff" stroke="#6b7280"/><text x="750" y="195" font-size="15">ゲストの値</text></g>
+<g><rect x="675" y="221" width="150" height="38" rx="6" fill="#fff" stroke="#6b7280"/><text x="750" y="245" font-size="15">ホストの値</text></g>
+<g><rect x="35" y="121" width="150" height="38" rx="6" fill="#fff" stroke="#6b7280"/><text x="110" y="145" font-size="15">VM exitなどの設定</text></g>
+<path d="M185 140H347" stroke="#1d4ed8" stroke-width="2.5" marker-end="url(#b)"/><text x="266" y="132" font-size="14" font-weight="bold" fill="#1d4ed8">書く</text>
+<path d="M185 190H347" stroke="#1d4ed8" stroke-width="2.5" marker-end="url(#b)"/><text x="266" y="182" font-size="14" font-weight="bold" fill="#1d4ed8">① 書く</text>
+<path d="M675 240H513" stroke="#1d4ed8" stroke-width="2.5" marker-end="url(#b)"/><text x="594" y="232" font-size="14" font-weight="bold" fill="#1d4ed8">② 書く</text>
+<path d="M510 190H672" stroke="#c2410c" stroke-width="2.5" marker-end="url(#c)"/><text x="591" y="182" font-size="14" font-weight="bold" fill="#c2410c">③ 読み込む</text>
+<text x="20" y="323" font-size="19" font-weight="bold" text-anchor="start">VM exit</text>
+<rect x="20" y="335" width="180" height="185" rx="10" fill="#eff6ff" stroke="#1d4ed8" stroke-width="1.5"/><text x="110" y="359" font-size="16" font-weight="bold">ハイパーバイザ</text>
+<rect x="335" y="335" width="190" height="185" rx="10" fill="#f3f4f6" stroke="#6b7280" stroke-width="1.5"/><text x="430" y="359" font-size="16" font-weight="bold">VMCS</text>
+<rect x="660" y="335" width="180" height="185" rx="10" fill="#fff7ed" stroke="#c2410c" stroke-width="1.5"/><text x="750" y="359" font-size="16" font-weight="bold">CPU</text>
+<g opacity=".45"><rect x="350" y="371" width="160" height="38" rx="6" fill="#fff" stroke="#6b7280"/><text x="430" y="395" font-size="15">control fields</text></g>
+<g><rect x="350" y="421" width="160" height="38" rx="6" fill="#fff" stroke="#6b7280"/><text x="430" y="445" font-size="15">guest-state</text></g>
+<g><rect x="350" y="471" width="160" height="38" rx="6" fill="#fff" stroke="#6b7280"/><text x="430" y="495" font-size="15">host-state</text></g>
+<g><rect x="35" y="421" width="150" height="38" rx="6" fill="#fff" stroke="#6b7280"/><text x="110" y="445" font-size="15">ゲストの値</text></g>
+<g><rect x="675" y="421" width="150" height="38" rx="6" fill="#fff" stroke="#6b7280"/><text x="750" y="445" font-size="15">ゲストの値</text></g>
+<g><rect x="675" y="471" width="150" height="38" rx="6" fill="#fff" stroke="#6b7280"/><text x="750" y="495" font-size="15">ホストの値</text></g>
+<path d="M675 440H513" stroke="#c2410c" stroke-width="2.5" marker-end="url(#c)"/><text x="594" y="432" font-size="14" font-weight="bold" fill="#c2410c">① 保存</text>
+<path d="M510 490H672" stroke="#c2410c" stroke-width="2.5" marker-end="url(#c)"/><text x="591" y="482" font-size="14" font-weight="bold" fill="#c2410c">② 読み込む</text>
+<path d="M350 440H188" stroke="#1d4ed8" stroke-width="2.5" marker-end="url(#b)"/><text x="269" y="432" font-size="14" font-weight="bold" fill="#1d4ed8">③ 読み出す</text>
+</svg>
