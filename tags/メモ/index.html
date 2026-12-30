@@ -15,7 +15,8 @@
 <span>1</span></li><li class="flex align-center"><a href=/categories/iot/>IoT</a>
 <span>1</span></li><li class="flex align-center"><a href=/categories/%E3%82%AA%E3%83%BC%E3%83%87%E3%82%A3%E3%82%AA/>オーディオ</a>
 <span>2</span></li></ul></li><li class=book-section-flat><a>Tags</a><ul><li class="flex align-center"><a href=/tags/bochs/>Bochs</a>
-<span>2</span></li><li class="flex align-center"><a href=/tags/scarlet/>Scarlet</a>
+<span>2</span></li><li class="flex align-center"><a href=/tags/intel/>Intel</a>
+<span>4</span></li><li class="flex align-center"><a href=/tags/scarlet/>Scarlet</a>
 <span>4</span></li><li class="flex align-center"><a href=/tags/vmx/>VMX</a>
 <span>4</span></li><li class="flex align-center"><a href=/tags/vt-x/>VT-X</a>
 <span>4</span></li><li class="flex align-center"><a href=/tags/x86_64/>X86_64</a>
@@ -58,6 +59,7 @@
 <a href=/tags/%E3%83%8F%E3%82%A4%E3%83%91%E3%83%BC%E3%83%90%E3%82%A4%E3%82%B6/>ハイパーバイザ</a>,
 <a href=/tags/vmx/>VMX</a>,
 <a href=/tags/vt-x/>VT-X</a>,
+<a href=/tags/intel/>Intel</a>,
 <a href=/tags/x86_64/>X86_64</a>,
 <a href=/tags/bochs/>Bochs</a>,
 <a href=/tags/%E3%83%A1%E3%83%A2/>メモ</a></div><div class=book-post-content><p>前回の続き。ゲストとホストは、同じCPUのレジスタを交代で使う。VMCSは、入れ替えるレジスタの値を置いておく場所になる。control fieldsには、どの操作でVM exitするかなどの設定を書く。VM entryの前に <a href=/posts/2026-12-30/>...</a></p></div></article><article class="markdown book-post"><h2><a href=/posts/2026-12-29/>自作ハイパーバイザをVMXに対応させる #3（実装編:VMCSの操作）</a></h2><div class="flex align-center text-small book-post-date"><img src=/icons/calendar.svg class=book-icon alt=Calendar>
@@ -67,6 +69,7 @@
 <a href=/tags/%E3%83%8F%E3%82%A4%E3%83%91%E3%83%BC%E3%83%90%E3%82%A4%E3%82%B6/>ハイパーバイザ</a>,
 <a href=/tags/vmx/>VMX</a>,
 <a href=/tags/vt-x/>VT-X</a>,
+<a href=/tags/intel/>Intel</a>,
 <a href=/tags/x86_64/>X86_64</a>,
 <a href=/tags/rust/>Rust</a>,
 <a href=/tags/%E3%83%A1%E3%83%A2/>メモ</a></div><div class=book-post-content><p>前回の続き。VMCSからVM-entryまで行きたかったが、Rust的にどう書くのが良いのか悩んでしまっていたら時間がかかってしまったので、今回はVMCSが扱えるところまでやった。VMCS用の領域は、VMXON regionと同じ形式で用意 <a href=/posts/2026-12-29/>...</a></p></div></article><article class="markdown book-post"><h2><a href=/posts/2026-12-27/>自作ハイパーバイザをVMXに対応させる #2（実装編:VMX有効化）</a></h2><div class="flex align-center text-small book-post-date"><img src=/icons/calendar.svg class=book-icon alt=Calendar>
@@ -76,6 +79,7 @@
 <a href=/tags/%E3%83%8F%E3%82%A4%E3%83%91%E3%83%BC%E3%83%90%E3%82%A4%E3%82%B6/>ハイパーバイザ</a>,
 <a href=/tags/vmx/>VMX</a>,
 <a href=/tags/vt-x/>VT-X</a>,
+<a href=/tags/intel/>Intel</a>,
 <a href=/tags/x86_64/>X86_64</a>,
 <a href=/tags/rust/>Rust</a>,
 <a href=/tags/%E3%83%A1%E3%83%A2/>メモ</a></div><div class=book-post-content><p>前回の続き。今回からは、実際にScarlet Hypervisor (SHV) の実装をやっていきつつ、その都度調べていく感じで。結局のところ、前回で説明した、VMX root / non-root の世界に入るためには、VMXを有効化する <a href=/posts/2026-12-27/>...</a></p></div></article><article class="markdown book-post"><h2><a href=/posts/2026-12-26/>自作ハイパーバイザをVMXに対応させる #1（環境構築とVMXの仕組み）</a></h2><div class="flex align-center text-small book-post-date"><img src=/icons/calendar.svg class=book-icon alt=Calendar>
@@ -85,6 +89,7 @@
 <a href=/tags/%E3%83%8F%E3%82%A4%E3%83%91%E3%83%BC%E3%83%90%E3%82%A4%E3%82%B6/>ハイパーバイザ</a>,
 <a href=/tags/vmx/>VMX</a>,
 <a href=/tags/vt-x/>VT-X</a>,
+<a href=/tags/intel/>Intel</a>,
 <a href=/tags/x86_64/>X86_64</a>,
 <a href=/tags/bochs/>Bochs</a>,
 <a href=/tags/%E3%83%A1%E3%83%A2/>メモ</a></div><div class=book-post-content><p>自作OS Scarletが持つハイパーバイザであるScarlet Hypervisor (SHV) をx86_64でも動かしたいので、VMX (Intel VT-x) でやる。とりあえず、IntelのSDMを読んでVMXの基本的なことを理解 <a href=/posts/2026-12-26/>...</a></p></div></article><footer class=book-footer><div class="flex flex-wrap justify-between"><div></div><div></div><div></div></div></footer><label for=menu-control class="hidden book-menu-overlay"></label></div><aside class=book-toc><div class=book-toc-content><nav><ul><li class=book-section-flat><a>Categories</a><ul><li class="flex align-center"><a href=/categories/%E3%82%BD%E3%83%95%E3%83%88%E3%82%A6%E3%82%A7%E3%82%A2/>ソフトウェア</a>
@@ -93,7 +98,8 @@
 <span>1</span></li><li class="flex align-center"><a href=/categories/iot/>IoT</a>
 <span>1</span></li><li class="flex align-center"><a href=/categories/%E3%82%AA%E3%83%BC%E3%83%87%E3%82%A3%E3%82%AA/>オーディオ</a>
 <span>2</span></li></ul></li><li class=book-section-flat><a>Tags</a><ul><li class="flex align-center"><a href=/tags/bochs/>Bochs</a>
-<span>2</span></li><li class="flex align-center"><a href=/tags/scarlet/>Scarlet</a>
+<span>2</span></li><li class="flex align-center"><a href=/tags/intel/>Intel</a>
+<span>4</span></li><li class="flex align-center"><a href=/tags/scarlet/>Scarlet</a>
 <span>4</span></li><li class="flex align-center"><a href=/tags/vmx/>VMX</a>
 <span>4</span></li><li class="flex align-center"><a href=/tags/vt-x/>VT-X</a>
 <span>4</span></li><li class="flex align-center"><a href=/tags/x86_64/>X86_64</a>
