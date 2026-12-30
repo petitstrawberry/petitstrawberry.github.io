@@ -19,4 +19,4 @@
 &lt;h2 id="vmx対応の確認"&gt;VMX対応の確認&lt;a class="anchor" href="#vmx%e5%af%be%e5%bf%9c%e3%81%ae%e7%a2%ba%e8%aa%8d"&gt;#&lt;/a&gt;&lt;/h2&gt;
 &lt;p&gt;結局のところ、&lt;a href="https://ichigo.dev/posts/2026-12-26/"&gt;前回&lt;/a&gt;で説明した、VMX root / non-root の世界に入るためには、VMXを有効化する必要がある。まずは、VMXに対応しているかどうかを確認する。&lt;/p&gt;</description></item><item><title>自作ハイパーバイザをVMXに対応させる #1（環境構築とVMXの仕組み）</title><link>https://ichigo.dev/posts/2026-12-26/</link><pubDate>Sat, 26 Dec 2026 19:34:52 +0900</pubDate><guid>https://ichigo.dev/posts/2026-12-26/</guid><description>&lt;blockquote class="book-hint info" &gt;
 今まで頑張ってそれっぽい記事にしようと思っていたけれど、気合を入れて書こうと思うとやる気が出るまでに非常に時間がかかるので、とりあえず思いついたことをメモしていく感じで書いていこうと思う。&lt;/blockquote&gt;
-&lt;p&gt;自作OS Scarletが持つハイパーバイザであるScarlet Hypervisor (SHV) をx86_64でも動かしたいので、VMXでやる。&lt;/p&gt;</description></item></channel></rss>
+&lt;p&gt;自作OS Scarletが持つハイパーバイザであるScarlet Hypervisor (SHV) をx86_64でも動かしたいので、VMX (Intel VT-x) でやる。&lt;/p&gt;</description></item></channel></rss>
